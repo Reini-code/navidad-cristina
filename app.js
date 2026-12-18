@@ -1,8 +1,8 @@
 'use strict';
 
-/* Nochebuena: 00:00 del 24 de diciembre de 2026 en Guadalajara (UTC−06:00).
+/* Navidad: 00:00 del 25 de diciembre de 2026 en Guadalajara (UTC−06:00).
    Este reloj es una espera visual; no constituye autenticación ni embargo de contenido. */
-const OPEN_AT = new Date('2026-12-24T00:00:00-06:00').getTime();
+const OPEN_AT = new Date('2026-12-25T00:00:00-06:00').getTime();
 const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
 const STORAGE_KEY = 'un-mar-de-navidad-v1';
@@ -76,7 +76,7 @@ const starMessages = [
 ];
 const heroMessages = [
   'Que tu sonrisa encuentre muchísimos motivos para aparecer. ♡',
-  'Caballita de mar, que tengas una Nochebuena tan bonita como tú.',
+  'Caballita de mar, que tengas una Navidad tan bonita como tú.',
   'Bonita: no olvides guardar un ratito del día solo para ti.',
   'Preciosa, que las luces de Navidad iluminen todos tus planes.',
   'Que hoy suene bonito, que huela a hogar y que se sienta a paz.'

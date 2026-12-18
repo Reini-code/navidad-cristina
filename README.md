@@ -16,8 +16,8 @@ Abrir `index.html` en un navegador moderno, o utilizar un servidor local:
 python3 -m http.server 8000
 ```
 
-La web se desbloquea visualmente a las **00:00 del 24/12/2026**, hora de Guadalajara (UTC−06:00). Antes solo aparece la cuenta regresiva. El reloj del navegador no es una barrera de seguridad: no publicar el contenido antes de esa fecha si se requiere impedir que terceros lo vean mediante las herramientas del navegador o el código fuente.
+La web se desbloquea visualmente a las **00:00 del 25/12/2026**, hora de Guadalajara (UTC−06:00). Antes solo aparece la cuenta regresiva. El reloj del navegador no es una barrera de seguridad: no publicar el contenido antes de esa fecha si se requiere impedir que terceros lo vean mediante las herramientas del navegador o el código fuente.
 
 La página no envía formularios, no recopila datos y no utiliza analítica. Los regalos que se abren y las ideas que se guardan en los cupones se conservan únicamente en el almacenamiento local del navegador; las notas del minipiano se conservan durante la visita. El audio se inicia solo al tocar un control. La melodía es original.
 
-El repositorio se mantiene privado durante la preparación. La publicación no está configurada todavía.
+El sitio está publicado mediante GitHub Pages. La cuenta regresiva controla la apertura visual, no el acceso al código fuente del repositorio público.
